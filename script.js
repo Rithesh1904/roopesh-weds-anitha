@@ -286,6 +286,16 @@
       "letter-signature",
       cfg.letter && isNonEmpty(cfg.letter.signature) ? cfg.letter.signature : couple.full
     );
+    var letterFamEl = document.getElementById("letter-families");
+    if (letterFamEl) {
+      var letterFamText = cfg.letter && cfg.letter.familiesLine;
+      if (isNonEmpty(letterFamText)) {
+        letterFamEl.textContent = letterFamText;
+        letterFamEl.hidden = false;
+      } else {
+        letterFamEl.hidden = true;
+      }
+    }
 
     // Ivory & Ruby Wax-Seal Keepsake Date Section
     setText("date-eyebrow", cfg.dateSection && cfg.dateSection.eyebrow);

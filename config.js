@@ -109,7 +109,8 @@ window.INVITATION_CONFIG = {
       "Please join us for a celebration of sacred vows, music, warmth, and joy at Yazhi Mahal, Kalavasal and Prince of Peace Church as we promise each other forever."
     ],
     closingPhrase: "With love,",
-    signature: "Roopesh & Anitha"
+    signature: "Roopesh & Anitha",
+    familiesLine: "& Families"
   },
 
   // Simple Ivory Fine Stationery Save the Date

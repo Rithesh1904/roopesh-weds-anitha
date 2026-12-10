@@ -1065,7 +1065,7 @@ html:not(.js-ready) .curtain-right {
   z-index: 2;
   max-width: 28rem;
   margin-inline: auto;
-  padding: clamp(1.65rem, 4.5vw, 2.5rem) clamp(1.5rem, 4.5vw, 2.35rem) clamp(6.25rem, 13vw, 8.25rem);
+  padding: clamp(1.65rem, 4.5vw, 2.5rem) clamp(1.5rem, 4.5vw, 2.35rem) clamp(7.25rem, 15vw, 9.25rem);
   text-align: center;
 }
 
@@ -1147,6 +1147,15 @@ html:not(.js-ready) .curtain-right {
   font-family: var(--font-display);
   font-size: 1.95rem;
   color: var(--ink-paper);
+}
+
+.letter-families {
+  margin: 0.15rem 0 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.08rem;
+  letter-spacing: 0.06em;
+  color: var(--accent);
 }
 
 /* ==========================================================================
