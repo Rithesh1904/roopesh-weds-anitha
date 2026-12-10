@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="ruby">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <title>Roopesh &amp; Anitha — Wedding Invitation</title>
+  <meta name="description" content="You are warmly invited to celebrate the wedding of Roopesh &amp; Anitha on 27 &amp; 28 December 2026 at Prince of Peace Church and Yazhi-The Grand Koodal (Yazhi Mahal), Kalavasal.">
+  <meta name="theme-color" content="#30030b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Roopesh Weds Anitha">
+  <meta property="og:title" content="Roopesh &amp; Anitha — Wedding Invitation">
+  <meta property="og:description" content="27 &amp; 28 December 2026 · Prince of Peace Church &amp; Yazhi-The Grand Koodal, Kalavasal">
+  <meta property="og:image" content="assets/stage-couple.jpg">
+  <meta property="og:image:alt" content="Roopesh and Anitha wedding invitation portrait">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Roopesh &amp; Anitha — Wedding Invitation">
+  <meta name="twitter:description" content="27 &amp; 28 December 2026 · Prince of Peace Church &amp; Yazhi-The Grand Koodal, Kalavasal">
+  <meta name="twitter:image" content="assets/stage-couple.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    document.documentElement.classList.add("js-ready");
+  </script>
+  <link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+  <a class="skip-link" href="#invitation-main">Skip to invitation</a>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Discreet Desktop Section Navigation Dots -->
+  <nav id="section-nav-dots" class="section-nav-dots" aria-label="Invitation sections" hidden>
+    <a href="#hero" class="nav-dot is-active" aria-label="Stage"><span>Stage</span></a>
+    <a href="#letter" class="nav-dot" aria-label="Letter"><span>Letter</span></a>
+    <a href="#date-section" class="nav-dot" aria-label="Save the date"><span>Date</span></a>
+    <a href="#schedule-section" class="nav-dot" aria-label="Timeline"><span>Timeline</span></a>
+    <a href="#venue-section" class="nav-dot" aria-label="Venues"><span>Venues</span></a>
+    <a href="#wishes-section" class="nav-dot" aria-label="Blessings"><span>Blessings</span></a>
+  </nav>
+
+  <!-- Opening Wine-Red Glitter Cover -->
+  <section
+    id="opening-gate"
+    class="opening-gate"
+    aria-label="Invitation cover"
+  >
+    <div class="glitter-base-sheen" aria-hidden="true"></div>
+    <canvas id="glitter-canvas" class="glitter-canvas" aria-hidden="true"></canvas>
+
+    <div class="opening-media-layer" aria-hidden="true">
+      <img id="opening-poster" class="opening-poster" alt="" hidden>
+      <video
+        id="opening-video"
+        class="opening-video"
+        playsinline
+        muted
+        preload="auto"
+        hidden
+      ></video>
+      <div class="opening-backdrop-vignette"></div>
+    </div>
+
+    <div class="opening-glitter-layout">
+      <!-- Editorial Wine-and-Gold Cover Centerpiece -->
+      <div class="opening-centerpiece">
+        <p id="opening-crest-label" class="opening-crest-label">
+          The Wedding Invitation
+        </p>
+        <p id="opening-couple-line" class="opening-couple-script">Roopesh &amp; Anitha</p>
+      </div>
+
+      <div class="opening-bottom-prompt">
+        <p id="opening-prompt-sub" class="opening-prompt-sub">
+          Click below to explore
+        </p>
+        <button id="open-invitation-btn" type="button" class="btn btn-glitter-open">
+          <span id="open-btn-text">Open invitation</span>
+        </button>
+      </div>
+    </div>
+
+    <button id="skip-opening-btn" type="button" class="btn btn-ghost opening-skip-btn" hidden>
+      Skip
+    </button>
+  </section>
+
+  <!-- Subtle Audio Control -->
+  <button
+    id="music-toggle"
+    type="button"
+    class="music-toggle"
+    aria-pressed="false"
+    aria-label="Play background music"
+    hidden
+  >
+    <span class="music-bars" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </span>
+    <span id="music-toggle-text" class="music-toggle-text">Sound off</span>
+  </button>
+  <audio id="bg-music" loop preload="none" hidden></audio>
+
+  <!-- Main Invitation Experience -->
+  <main id="invitation-main" class="invitation-main" tabindex="-1">
+    <!-- Hero Stage with Velvet Theatre Curtains & Couple Spotlight -->
+    <header id="hero" class="section hero-stage-section">
+      <div class="stage-backdrop" aria-hidden="true">
+        <img
+          id="hero-stage-image"
+          class="stage-couple-img"
+          src="assets/stage-couple.jpg"
+          alt="Roopesh and Anitha beneath a warm stage spotlight"
+        >
+        <div class="stage-spotlight-cone"></div>
+        <div class="stage-vignette"></div>
+        <canvas id="stage-sparkle-canvas" class="stage-sparkle-canvas"></canvas>
+      </div>
+
+      <div class="theatre-curtains" aria-hidden="true">
+        <div class="curtain-panel curtain-left"></div>
+        <div class="curtain-panel curtain-right"></div>
+      </div>
+
+      <div class="container editorial-column hero-inner">
+        <div class="hero-copy-block">
+          <p id="hero-invitation-line" class="hero-kicker hero-stagger-1">
+            Together with their families
+          </p>
+
+          <h1 class="hero-names" aria-label="Roopesh and Anitha">
+            <span id="hero-name-first" class="hero-name hero-stagger-2">Roopesh</span>
+            <span id="hero-conjunction" class="hero-ampersand hero-stagger-3" aria-hidden="true">&amp;</span>
+            <span id="hero-name-second" class="hero-name hero-stagger-4">Anitha</span>
+          </h1>
+
+          <p id="hero-invite-sub" class="hero-invite-sub hero-stagger-5">
+            invite you to celebrate their wedding
+          </p>
+          <p id="hero-date-dots" class="hero-date-dots hero-stagger-5">28 · 12 · 2026</p>
+          <p id="hero-venue-summary" class="hero-venue hero-stagger-5">Yazhi Mahal, Kalavasal</p>
+        </div>
+
+        <a id="hero-scroll-cue" href="#letter" class="scroll-cue hero-stagger-6">
+          <span id="hero-scroll-label">Scroll down</span>
+          <span class="scroll-cue-line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Moving Liquid Crimson Silk & Slow-Jumping Lace Envelope Letter -->
+    <section id="letter" class="section silk-letter-section" aria-labelledby="letter-heading">
+      <div class="silk-bg-wrap" aria-hidden="true">
+        <img
+          id="silk-backdrop-img"
+          class="silk-backdrop-img silk-in-motion"
+          src="assets/silk-backdrop.jpg"
+          alt=""
+        >
+        <div class="silk-light-sweep"></div>
+        <div class="silk-scrim"></div>
+      </div>
+
+      <div class="container editorial-column">
+        <div class="reveal-target lace-envelope-stage" data-reveal>
+          <div class="vellum-veil" aria-hidden="true"></div>
+
+          <div class="envelope-assembly">
+            <!-- Open Lace Top Flap (strictly tucked behind the rising card, never protruding below) -->
+            <div class="lace-envelope-top-flap" aria-hidden="true">
+              <svg class="lace-top-flap-svg" viewBox="0 0 520 130" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <pattern id="lace-pattern-top" width="36" height="36" patternUnits="userSpaceOnUse">
+                    <path d="M18,5 Q24,13 18,18 Q12,13 18,5 Z M18,31 Q24,23 18,18 Q12,23 18,31 Z M5,18 Q13,12 18,18 Q13,24 5,18 Z M31,18 Q23,12 18,18 Q23,24 31,18 Z" fill="rgba(247,238,230,0.14)" stroke="rgba(247,238,230,0.3)" stroke-width="0.75"/>
+                    <circle cx="18" cy="18" r="2.2" fill="rgba(247,238,230,0.38)"/>
+                  </pattern>
+                </defs>
+                <path d="M4,128 L260,8 L516,128 Z" fill="#460916"/>
+                <path d="M4,128 L260,8 L516,128 Z" fill="url(#lace-pattern-top)"/>
+                <path d="M4,128 L260,8 L516,128" fill="none" stroke="rgba(247,238,230,0.85)" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="1 7"/>
+              </svg>
+            </div>
+
+            <!-- Deep Burgundy Envelope Pocket Interior -->
+            <div class="envelope-interior" aria-hidden="true"></div>
+
+            <!-- Slow-Jumping Paper Letter Card -->
+            <div class="letter-card-track">
+              <article class="paper-card letter-card">
+                <h2 id="letter-heading" class="letter-salutation">Dear family and friends</h2>
+                <div id="letter-paragraphs" class="letter-body">
+                  <p>We have waited for this day for a long time and we would love to spend it with the people we hold closest.</p>
+                  <p>Please join us for a celebration of sacred vows, music, warmth, and joy at Yazhi Mahal, Kalavasal and Prince of Peace Church as we promise each other forever.</p>
+                </div>
+                <p id="letter-closing" class="letter-closing">With love,</p>
+                <p id="letter-signature" class="letter-signature">Roopesh &amp; Anitha</p>
+              </article>
+            </div>
+
+            <!-- Ornate Scalloped Lace Envelope Front Pocket -->
+            <div class="lace-envelope-pocket" aria-hidden="true">
+              <svg class="lace-pocket-svg" viewBox="0 0 520 270" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <pattern id="lace-floral" width="36" height="36" patternUnits="userSpaceOnUse">
+                    <path d="M18,5 Q24,13 18,18 Q12,13 18,5 Z M18,31 Q24,23 18,18 Q12,23 18,31 Z M5,18 Q13,12 18,18 Q13,24 5,18 Z M31,18 Q23,12 18,18 Q23,24 31,18 Z" fill="rgba(247,238,230,0.13)" stroke="rgba(247,238,230,0.3)" stroke-width="0.75"/>
+                    <path d="M0,0 Q10,6 18,0 M18,0 Q26,6 36,0 M0,36 Q10,30 18,36 M18,36 Q26,30 36,36" fill="none" stroke="rgba(217,180,124,0.2)" stroke-width="0.7"/>
+                    <circle cx="18" cy="18" r="2.2" fill="rgba(247,238,230,0.38)"/>
+                  </pattern>
+                </defs>
+                <path d="M0,18 L260,128 L520,18 L520,262 Q520,270 512,270 L8,270 Q0,270 0,262 Z" fill="#350611"/>
+                <path d="M0,18 L260,128 L520,18 L520,262 Q520,270 512,270 L8,270 Q0,270 0,262 Z" fill="url(#lace-floral)"/>
+                <path d="M2,19 L260,129 L518,19" fill="none" stroke="rgba(247,238,230,0.88)" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="1 7"/>
+                <path d="M2,19 L260,129 L518,19" fill="none" stroke="rgba(217,180,124,0.55)" stroke-width="1"/>
+                <path d="M3,20 L3,262 Q3,267 9,267 L511,267 Q517,267 517,262 L517,20" fill="none" stroke="rgba(247,238,230,0.58)" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simple All-Ivory Fine Stationery Card (Save the Date) -->
+    <section id="date-section" class="section section-crimson-glow date-section" aria-labelledby="date-eyebrow">
+      <canvas id="date-sparkle-canvas" class="date-sparkle-canvas" aria-hidden="true"></canvas>
+
+      <div class="container editorial-column reveal-target" data-reveal>
+        <div class="section-header">
+          <div class="filigree-divider" aria-hidden="true">
+            <span class="filigree-wing"></span>
+            <span class="filigree-diamond"></span>
+            <span class="filigree-wing"></span>
+          </div>
+          <h2 id="date-eyebrow" class="eyebrow-script">Save the date</h2>
+        </div>
+
+        <div id="date-cinema-stage" class="ivory-date-card">
+          <div class="ivory-date-inner">
+            <p id="pass-monogram" class="ivory-date-monogram">R &amp; A</p>
+            <p class="ivory-date-month">DECEMBER · 2026</p>
+
+            <div class="ivory-date-nums">
+              <span class="ivory-num-secondary">27</span>
+              <span class="ivory-num-amp">&amp;</span>
+              <span id="reel-day" class="ivory-num-primary">28</span>
+            </div>
+
+            <span class="ivory-date-rule" aria-hidden="true"></span>
+
+            <div class="ivory-date-lines">
+              <p id="pass-eve-label" class="ivory-event-line">27 Dec · 7:00 PM · Reception</p>
+              <p id="pass-day-label" class="ivory-event-line ivory-event-strong">28 Dec · 9:00 AM · Church Wedding</p>
+            </div>
+            <p id="date-readable" class="sr-only-readable">Monday, 28 December 2026 · 9:00 AM IST</p>
+
+            <div id="countdown-grid" class="ivory-countdown-row" aria-live="off">
+              <div class="ivory-cd-cell">
+                <span id="cd-days" class="countdown-value">--</span>
+                <span id="cd-days-label" class="countdown-label">Days</span>
+              </div>
+              <span class="ivory-cd-sep" aria-hidden="true"></span>
+              <div class="ivory-cd-cell">
+                <span id="cd-hours" class="countdown-value">--</span>
+                <span id="cd-hours-label" class="countdown-label">Hours</span>
+              </div>
+              <span class="ivory-cd-sep" aria-hidden="true"></span>
+              <div class="ivory-cd-cell">
+                <span id="cd-minutes" class="countdown-value">--</span>
+                <span id="cd-minutes-label" class="countdown-label">Mins</span>
+              </div>
+            </div>
+            <p id="countdown-status-msg" class="countdown-status-msg" hidden></p>
+
+            <button id="add-to-calendar-btn" type="button" class="btn btn-ivory-calendar">
+              Add to calendar
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Ivory-and-Gold Chaptered Wedding Itinerary -->
+    <section id="schedule-section" class="section section-velvet schedule-section" aria-labelledby="schedule-heading">
+      <canvas id="timeline-fx-canvas" class="timeline-fx-canvas" aria-hidden="true"></canvas>
+
+      <div class="container editorial-column">
+        <div class="section-header reveal-target" data-reveal>
+          <div class="filigree-divider" aria-hidden="true">
+            <span class="filigree-wing"></span>
+            <span class="filigree-diamond"></span>
+            <span class="filigree-wing"></span>
+          </div>
+          <p id="schedule-eyebrow" class="eyebrow">Celebration Timeline</p>
+          <h2 id="schedule-heading" class="section-title">Two Days of Joy</h2>
+          <p id="schedule-note" class="section-note"></p>
+        </div>
+
+        <div class="itinerary-stage">
+          <div id="timeline-spine" class="itinerary-rail" aria-hidden="true">
+            <span class="spine-tassel-drop" aria-hidden="true"></span>
+          </div>
+          <ol id="schedule-timeline" class="itinerary-list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated Dual-Venue Showcase -->
+    <section id="venue-section" class="section section-obsidian venue-section" aria-labelledby="venue-heading">
+      <div class="container editorial-column">
+        <div class="section-header reveal-target" data-reveal>
+          <div class="filigree-divider" aria-hidden="true">
+            <span class="filigree-wing"></span>
+            <span class="filigree-diamond"></span>
+            <span class="filigree-wing"></span>
+          </div>
+          <p id="venue-eyebrow" class="eyebrow">Sacred &amp; Celebratory Settings</p>
+          <h2 id="venue-heading" class="section-title">Wedding Venues</h2>
+          <p id="venue-section-note" class="section-note"></p>
+        </div>
+
+        <div id="venue-cards-grid" class="venue-cards-grid"></div>
+        <div id="venue-embed-wrap" class="venue-embed-wrap" hidden></div>
+      </div>
+    </section>
+
+    <!-- Humble Blessings & Celebratory Gift Shower -->
+    <section id="wishes-section" class="section section-velvet wishes-section" aria-labelledby="wishes-heading">
+      <canvas id="wishes-shower-canvas" class="wishes-shower-canvas" aria-hidden="true"></canvas>
+
+      <div class="container editorial-column reveal-target" data-reveal>
+        <div class="paper-card wishes-card">
+          <div class="wishes-gift-crest" aria-hidden="true">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <rect x="12" y="26" width="40" height="28" rx="3" fill="none" stroke="#8f1426" stroke-width="1.6"/>
+              <path d="M10,20 H54 V27 H10 Z" fill="none" stroke="#8f1426" stroke-width="1.6"/>
+              <line x1="32" y1="20" x2="32" y2="54" stroke="#d9b47c" stroke-width="2"/>
+              <path d="M32,20 C26,10 16,12 20,20 C24,20 29,20 32,20 Z" fill="none" stroke="#8f1426" stroke-width="1.5"/>
+              <path d="M32,20 C38,10 48,12 44,20 C40,20 35,20 32,20 Z" fill="none" stroke="#8f1426" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <p id="wishes-eyebrow" class="eyebrow eyebrow-on-paper">With Humble Gratitude</p>
+          <h2 id="wishes-heading" class="wishes-humble-title">Your Presence Is Our Dearest Blessing</h2>
+          <div class="hairline-rule hairline-rule-dark" aria-hidden="true"></div>
+          <p id="wishes-body" class="wishes-humble-body"></p>
+          <p id="wishes-footnote" class="wishes-footnote"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Optional Guest Replies (RSVP) Section -->
+    <section id="rsvp-section" class="section section-obsidian rsvp-section" aria-labelledby="rsvp-heading" hidden>
+      <div class="container editorial-column reveal-target" data-reveal>
+        <div class="section-header">
+          <p id="rsvp-eyebrow" class="eyebrow">Guest Reply</p>
+          <h2 id="rsvp-heading" class="section-title">Kindly Reply</h2>
+          <p id="rsvp-intro" class="section-note"></p>
+        </div>
+
+        <div class="paper-card rsvp-card">
+          <p id="rsvp-demo-banner" class="rsvp-demo-banner" hidden></p>
+
+          <form id="rsvp-form" class="rsvp-form" novalidate>
+            <div class="form-field">
+              <label id="rsvp-name-label" for="rsvp-name">Full name</label>
+              <input
+                id="rsvp-name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+                aria-describedby="rsvp-name-error"
+              >
+              <p id="rsvp-name-error" class="field-error" role="alert" hidden></p>
+            </div>
+
+            <fieldset class="form-field form-fieldset">
+              <legend id="rsvp-attendance-label">Will you attend?</legend>
+              <div class="radio-group">
+                <label class="radio-option">
+                  <input type="radio" name="attendance" value="yes" required>
+                  <span id="rsvp-yes-label">Joyfully accepts</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="attendance" value="no" required>
+                  <span id="rsvp-no-label">Regretfully declines</span>
+                </label>
+              </div>
+              <p id="rsvp-attendance-error" class="field-error" role="alert" hidden></p>
+            </fieldset>
+
+            <div class="form-field">
+              <label id="rsvp-guests-label" for="rsvp-guests">Number of guests</label>
+              <input
+                id="rsvp-guests"
+                name="guests"
+                type="number"
+                min="1"
+                max="12"
+                value="1"
+              >
+            </div>
+
+            <div class="form-field">
+              <label id="rsvp-notes-label" for="rsvp-notes">Message or dietary notes (optional)</label>
+              <textarea id="rsvp-notes" name="notes" rows="3"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button id="rsvp-submit-btn" type="submit" class="btn btn-paper-accent">
+                Send reply
+              </button>
+            </div>
+
+            <div id="rsvp-feedback" class="rsvp-feedback" role="status" aria-live="polite" hidden>
+              <p id="rsvp-feedback-text"></p>
+              <button id="rsvp-retry-btn" type="button" class="btn btn-paper-outline" hidden>
+                Try again
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Footer (with "& Families" below Roopesh & Anitha) -->
+    <footer id="closing-section" class="section section-obsidian closing-section">
+      <div class="container editorial-column reveal-target" data-reveal>
+        <div class="filigree-divider" aria-hidden="true">
+          <span class="filigree-wing"></span>
+          <span class="filigree-diamond"></span>
+          <span class="filigree-wing"></span>
+        </div>
+        <p id="closing-eyebrow" class="eyebrow">With Love &amp; Gratitude</p>
+        <p id="closing-message" class="closing-message">
+          We look forward with full hearts to celebrating these sacred days alongside you.
+        </p>
+        <p id="closing-signoff" class="closing-signoff">Roopesh &amp; Anitha</p>
+        <p id="closing-families" class="closing-families">&amp; Families</p>
+        <p id="closing-date" class="closing-date">28 December 2026</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Floating Reply Button -->
+  <a
+    id="floating-rsvp"
+    href="#rsvp-section"
+    class="floating-rsvp"
+    hidden
+  >
+    <span id="floating-rsvp-label">Reply</span>
+  </a>
+
+  <script src="config.js?v=10"></script>
+  <script src="script.js?v=9"></script>
+</body>
+</html>
