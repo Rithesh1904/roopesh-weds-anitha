@@ -6,7 +6,7 @@
    ========================================================================== */
 
 :root {
-  --font-display: "Great Vibes", "Snell Roundhand", "Brush Script MT", "Cormorant Garamond", Georgia, serif;
+  --font-display: "Alex Brush", "Great Vibes", "Snell Roundhand", "Brush Script MT", "Cormorant Garamond", Georgia, serif;
   --font-serif: "Cormorant Garamond", "Palatino Linotype", "Book Antiqua", Georgia, "Times New Roman", serif;
   --font-humble: "Lora", "Palatino Linotype", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
@@ -553,12 +553,9 @@ svg {
 
 .opening-couple-script {
   margin: 0 0 0.5rem;
-  font-family: "Playfair Display", var(--font-serif);
-  font-style: italic;
-  font-weight: 600;
-  font-size: clamp(2.1rem, 8vw, 3.35rem);
-  line-height: 1.12;
-  letter-spacing: 0.02em;
+  font-family: var(--font-display);
+  font-size: clamp(2.85rem, 10.5vw, 4rem);
+  line-height: 1.05;
   color: #ffffff;
   text-shadow: 0 4px 24px rgba(0, 0, 0, 0.9);
 }
@@ -858,12 +855,11 @@ html:not(.js-ready) .curtain-right {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.08rem;
-  font-family: "Playfair Display", var(--font-serif);
-  font-style: italic;
-  font-weight: 600;
-  font-size: clamp(2.9rem, 9.2vw, 4.6rem);
-  line-height: 1.02;
+  gap: 0.05rem;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(3.35rem, 10.5vw, 5.25rem);
+  line-height: 0.96;
   color: #ffffff;
   text-shadow: 0 4px 24px rgba(0, 0, 0, 0.85);
 }
@@ -1148,10 +1144,8 @@ html:not(.js-ready) .curtain-right {
 
 .letter-signature {
   margin: 0;
-  font-family: "Playfair Display", var(--font-serif);
-  font-style: italic;
-  font-weight: 600;
-  font-size: 1.55rem;
+  font-family: var(--font-display);
+  font-size: 1.95rem;
   color: var(--ink-paper);
 }
 
