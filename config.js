@@ -67,9 +67,9 @@ window.INVITATION_CONFIG = {
         name: "Prince of Peace Church",
         address: "Church Wedding Ceremony",
         note: "Sacred morning marriage vows and holy matrimony as our families gather in prayer and blessing.",
-        image: "assets/venue-church.jpg",
-        imageAlt: "Sunlit stone wedding church aisle adorned with ivory florals and candlesticks",
-        mapUrl: ""
+        image: "assets/venue-church.jpg?v=13",
+        imageAlt: "Prince of Peace Church wedding ceremony venue",
+        mapUrl: "https://maps.app.goo.gl/AdoLTupp4ENTpBqA8?g_st=ic"
       }
     ]
   },
@@ -222,7 +222,9 @@ window.INVITATION_CONFIG = {
     eyebrow: "With Love & Gratitude",
     message: "We look forward with full hearts to celebrating these sacred days alongside you.",
     signOff: "Roopesh & Anitha",
-    familiesLine: "& Families"
+    familiesLine: "& Families",
+    complimentsLabel: "With Best Compliments",
+    complimentsNames: "PPA Vegetable, MNS Vegetable Mart & AVGA\u00a0Firms"
   },
 
   ui: {

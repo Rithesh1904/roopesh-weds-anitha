@@ -336,6 +336,18 @@
       }
     }
     setText("closing-date", eventDisplay.shortDate);
+
+    var compWrap = document.getElementById("closing-compliments");
+    if (compWrap) {
+      var compNames = cfg.closing && cfg.closing.complimentsNames;
+      if (isNonEmpty(compNames)) {
+        setText("closing-compliments-label", cfg.closing.complimentsLabel);
+        setText("closing-compliments-names", compNames);
+        compWrap.hidden = false;
+      } else {
+        compWrap.hidden = true;
+      }
+    }
   }
 
   /* ========================================================================
