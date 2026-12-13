@@ -67,7 +67,7 @@ window.INVITATION_CONFIG = {
         name: "Prince of Peace Church",
         address: "Church Wedding Ceremony",
         note: "Sacred morning marriage vows and holy matrimony as our families gather in prayer and blessing.",
-        image: "assets/venue-church.jpg?v=13",
+        image: "assets/venue-church.jpg?v=14",
         imageAlt: "Prince of Peace Church wedding ceremony venue",
         mapUrl: "https://maps.app.goo.gl/AdoLTupp4ENTpBqA8?g_st=ic"
       }

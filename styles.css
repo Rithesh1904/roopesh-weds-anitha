@@ -1716,12 +1716,27 @@ html:not(.js-ready) .curtain-right {
   background: #1a0207;
 }
 
+.venue-showcase-card:nth-child(2) .venue-media-frame {
+  aspect-ratio: 1 / 1;
+}
+
+@media (min-width: 768px) {
+  .venue-showcase-card:nth-child(2) .venue-media-frame {
+    aspect-ratio: 5 / 4;
+  }
+}
+
 .venue-vignette-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   transform: scale(1.1);
   transition: transform 1800ms var(--ease-editorial);
+}
+
+.venue-showcase-card:nth-child(2) .venue-vignette-img {
+  object-position: center 42%;
+  transform: scale(1);
 }
 
 .js-ready .venue-showcase-card:not(.is-venue-visible) .venue-media-frame {
@@ -1735,6 +1750,10 @@ html:not(.js-ready) .curtain-right {
 
 .venue-showcase-card.is-venue-visible .venue-vignette-img {
   transform: scale(1.01);
+}
+
+.venue-showcase-card:nth-child(2).is-venue-visible .venue-vignette-img {
+  transform: scale(1);
 }
 
 .venue-badge {
