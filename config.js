@@ -224,7 +224,7 @@ window.INVITATION_CONFIG = {
     signOff: "Roopesh & Anitha",
     familiesLine: "& Families",
     complimentsLabel: "With Best Compliments",
-    complimentsNames: "PPA Vegetable, MNS Vegetable Mart & AVGA\u00a0Firms"
+    complimentsNames: "PPA Vegetables, MNS Vegetable Mart & AVGA Firms"
   },
 
   ui: {

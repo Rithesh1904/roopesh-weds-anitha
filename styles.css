@@ -1969,12 +1969,12 @@ body.has-floating-rsvp .closing-section {
 .closing-compliments {
   margin: 2.25rem auto 0;
   padding-top: 1.4rem;
-  max-width: 30rem;
+  max-width: 100%;
   border-top: 1px solid rgba(217, 180, 124, 0.22);
 }
 
 .closing-compliments-label {
-  margin: 0 0 0.4rem;
+  margin: 0 0 0.45rem;
   font-size: 0.68rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -1984,11 +1984,12 @@ body.has-floating-rsvp .closing-section {
 .closing-compliments-names {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(1.02rem, 2.8vw, 1.2rem);
-  font-weight: 500;
-  line-height: 1.5;
-  letter-spacing: 0.03em;
-  color: var(--ink-dark);
+  font-size: clamp(0.84rem, 3.65vw, 1.45rem);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.015em;
+  white-space: nowrap;
+  color: #fff6e6;
 }
 
 .floating-rsvp {
