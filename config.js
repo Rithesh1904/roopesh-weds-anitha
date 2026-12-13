@@ -124,7 +124,8 @@ window.INVITATION_CONFIG = {
     countdownLabels: {
       days: "Days",
       hours: "Hours",
-      minutes: "Mins"
+      minutes: "Mins",
+      seconds: "Secs"
     },
     eventDayMessage: "Today we celebrate together.",
     pastEventMessage: "Celebrated with gratitude and joy."

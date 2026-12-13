@@ -316,6 +316,7 @@
       setText("cd-days-label", cfg.dateSection.countdownLabels.days);
       setText("cd-hours-label", cfg.dateSection.countdownLabels.hours);
       setText("cd-minutes-label", cfg.dateSection.countdownLabels.minutes);
+      setText("cd-seconds-label", cfg.dateSection.countdownLabels.seconds);
     }
 
     // Closing with "& Families"
@@ -506,6 +507,7 @@
     if (!gridEl || !msgEl) return;
 
     var parts = eventDisplay.parts;
+    var serverOffsetMs = 0;
     var endOfEventDayMs =
       zonedWallTimeToUtcMs(
         parts.year,
@@ -517,18 +519,20 @@
       ) + 59999;
 
     function tick() {
-      var nowMs = Date.now();
+      var nowMs = Date.now() + serverOffsetMs;
       var diffMs = eventDisplay.startMs - nowMs;
 
       if (diffMs > 0) {
-        var totalMinutes = Math.floor(diffMs / 60000);
-        var days = Math.floor(totalMinutes / (60 * 24));
-        var hours = Math.floor((totalMinutes % (60 * 24)) / 60);
-        var minutes = totalMinutes % 60;
+        var totalSeconds = Math.floor(diffMs / 1000);
+        var days = Math.floor(totalSeconds / 86400);
+        var hours = Math.floor((totalSeconds % 86400) / 3600);
+        var minutes = Math.floor((totalSeconds % 3600) / 60);
+        var seconds = totalSeconds % 60;
 
         setText("cd-days", String(Math.max(0, days)));
         setText("cd-hours", String(Math.max(0, hours)).padStart(2, "0"));
         setText("cd-minutes", String(Math.max(0, minutes)).padStart(2, "0"));
+        setText("cd-seconds", String(Math.max(0, seconds)).padStart(2, "0"));
         gridEl.hidden = false;
         msgEl.hidden = true;
         return;
@@ -561,8 +565,33 @@
       }
     }
 
+    if (
+      typeof window.fetch === "function" &&
+      (window.location.protocol === "https:" || window.location.protocol === "http:")
+    ) {
+      window
+        .fetch(window.location.href, { method: "HEAD", cache: "no-store" })
+        .then(function (resp) {
+          var dateHdr = resp && resp.headers && resp.headers.get("date");
+          if (!dateHdr) return;
+          var serverMs = Date.parse(dateHdr);
+          if (!isNaN(serverMs)) {
+            var delta = serverMs - Date.now();
+            // Only apply offset if device clock differs noticeably (> 60s)
+            if (Math.abs(delta) > 60000) {
+              serverOffsetMs = delta;
+              tick();
+            }
+          }
+        })
+        .catch(function () {});
+    }
+
     tick();
-    window.setInterval(tick, 15000);
+    window.setInterval(tick, 1000);
+    document.addEventListener("visibilitychange", function () {
+      if (!document.hidden) tick();
+    });
   }
 
   /* ========================================================================

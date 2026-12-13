@@ -1325,18 +1325,18 @@ html:not(.js-ready) .curtain-right {
 
 .ivory-countdown-row {
   width: 100%;
-  max-width: 21rem;
+  max-width: 24rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(1rem, 4.5vw, 1.75rem);
-  padding: 0.85rem 0.5rem;
+  gap: clamp(0.55rem, 2.8vw, 1.25rem);
+  padding: 0.85rem 0.35rem;
   margin-bottom: 1.45rem;
   border-block: 1px solid rgba(158, 115, 59, 0.24);
 }
 
 .ivory-cd-cell {
-  min-width: 3.4rem;
+  min-width: 2.75rem;
   text-align: center;
 }
 
@@ -1349,7 +1349,8 @@ html:not(.js-ready) .curtain-right {
 .countdown-value {
   display: block;
   font-family: "Playfair Display", var(--font-serif);
-  font-size: clamp(1.55rem, 4.5vw, 2rem);
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(1.38rem, 4.2vw, 1.95rem);
   line-height: 1.05;
   color: #4b0714;
 }
